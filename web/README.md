@@ -35,7 +35,7 @@ values. Blocks use height cursors with 12 rows per page, and Home shows four
 blocks. Address/circuit histories show 20 rows per page. Each block's transfer,
 registration and proof lists are paged locally within the contract's
 100-row-per-list limit. Miner shares show up to
-100 indexed miners, with the three configured demo nodes always labeled.
+100 indexed miners, with the five configured devnet nodes always labeled.
 
 Search accepts block heights, raw/0x hashes and prefixed `blk:`, `tx:` and
 `addr:` identifiers. Optional PoUW mode also supports `proof:` and `circ:`.

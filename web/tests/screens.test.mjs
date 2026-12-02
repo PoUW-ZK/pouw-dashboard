@@ -77,13 +77,13 @@ test("a changed subscription snapshot replaces the visible tip, including a reor
   dispose();
 });
 
-test("mining keeps all three real node labels and shows zero wins honestly", () => {
+test("mining keeps all five real node labels and shows zero wins honestly", () => {
   const { prime, render } = fixture();
   prime("HomeStats");
   prime("Mining", {}, { stats: [{ block_count: "0", avg_block_interval_s: null }], useful_work: [], miner_shares: [] });
   const html = render("/mining");
-  for (const node of ["Node 1", "Node 2", "Node 3"]) assert.match(html, new RegExp(node));
-  assert.equal((html.match(/0%/g) ?? []).length, 3);
+  for (const node of ["Node 1", "Node 2", "Node 3", "Node 4", "Node 5"]) assert.match(html, new RegExp(node));
+  assert.equal((html.match(/0%/g) ?? []).length, 5);
   assert.doesNotMatch(html, /Useful work/);
 });
 

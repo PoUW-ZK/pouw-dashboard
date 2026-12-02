@@ -230,9 +230,8 @@ refresh when the live tip changes, including reorgs and reconnects. There is no
 
 Demo builds hide Circuits and proof screens. Set `VITE_SHOW_POUW=true` to enable
 them in development, or `VITE_USE_MOCKS=true` for static frontend preview data.
-The three demo miner reward keys can be overridden with the public
-`VITE_NODE_1_MINER_ADDRESS`, `VITE_NODE_2_MINER_ADDRESS` and
-`VITE_NODE_3_MINER_ADDRESS` build arguments.
+The five devnet miner reward keys can be overridden with the public
+`VITE_NODE_1_MINER_ADDRESS` … `VITE_NODE_5_MINER_ADDRESS` build arguments.
 
 For a convenient local startup, run `./dev.sh` as your regular user. It resolves
 its own paths, requests sudo for Docker when necessary, builds/starts the
